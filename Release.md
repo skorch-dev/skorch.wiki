@@ -7,14 +7,15 @@
    1. rename `UNRELEASED` section to new version
    1. create new `UNRELEASED` section
    1. update links at the bottom of `CHANGES.md`
-1. use git grep `TODO` to find deprecations for the new version
+1. use git grep `TODO` to find and fix deprecations for the new version
 1. commit any changes
+1. write a nice summary with the highlights of the current release
 1. push changes
 1. create PR
-1. challenge, then merge PR
+1. challenge, then merge PR -- add the summary to the commit message
 1. run `PYTORCH_VERSION=1.1.0 ./scripts/deploy.sh stage`
 1. verify test results and package on [pypi testing](https://test.pypi.org/project/skorch/)
 1. run `PYTORCH_VERSION=1.1.0 ./scripts/deploy.sh live`
 1. verify test results and package on [pypi](https://pypi.org/project/skorch/)
-1. create `v<VERSION>` tag using github [release tool](https://github.com/skorch-dev/skorch/releases) and write a nice summary with the highlights of the current release
+1. create `v<VERSION>` tag using github [release tool](https://github.com/skorch-dev/skorch/releases) and add the summary
 1. after the release, update the `VERSION` again, this time to the next higher minor version + `dev` (e.g. `0.9.1dev`)
