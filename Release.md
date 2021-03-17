@@ -1,6 +1,7 @@
 # How to create a new release of skorch
 
 1. check project board for new release: everything done?
+1. ensure that current state of master is fetched
 1. create a new branch
 1. change `VERSION` to new version
 1. update `CHANGES.md`
