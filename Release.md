@@ -14,9 +14,9 @@
 1. create PR
 1. challenge, then merge PR -- add the summary to the commit message
 1. ensure that current state of master is fetched
-1. run `PYTORCH_VERSION=1.8.1 ./scripts/deploy.sh stage`
+1. run `PYTORCH_VERSION=1.8.1 ./scripts/deploy.sh stage` (use a recent pytorch version)
 1. verify test results and package on [pypi testing](https://test.pypi.org/project/skorch/)
-1. run `PYTORCH_VERSION=1.8.1 ./scripts/deploy.sh live`
+1. run `PYTORCH_VERSION=1.8.1 ./scripts/deploy.sh live` (use a recent pytorch version)
 1. verify test results and package on [pypi](https://pypi.org/project/skorch/)
 1. create `v<VERSION>` tag using github [release tool](https://github.com/skorch-dev/skorch/releases) and add the summary
 1. after the release, update the `VERSION` again, this time to the next higher patch version + `dev` (e.g. `0.9.1dev`)
