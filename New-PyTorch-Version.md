@@ -3,6 +3,6 @@ When adding support for a new PyTorch version, do the following:
 - Update `.github/workflows/testing.yml` (exclude combinations if necessary)
 - Add new PyTorch version in `README.rst` (possibly update cudatoolkit version)
 - Add new PyTorch version in `docs/user/installation.rst` (possibly update cudatoolkit version)
-- Remove old PyTorch version (we officially support the latest minor 4 versions)
-- Create a PR to perform the CI matrix
+- Remove old PyTorch version (we officially support the 4 latest minor versions)
+- Create a PR to run the CI matrix
 - Fix issues if any
