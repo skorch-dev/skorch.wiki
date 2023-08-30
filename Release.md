@@ -1,7 +1,7 @@
 # How to create a new release of skorch
 
 1. check project board for new release: everything done?
-1. create a new branch
+1. create a new branch (`release-X.Y.Z`)
 1. change `VERSION` to new version
 1. update `CHANGES.md`
    1. rename `UNRELEASED` section to new version
