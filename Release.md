@@ -19,6 +19,6 @@
 1. run `PYTORCH_VERSION=1.8.1 ./scripts/deploy.sh live` (use a recent pytorch version)
 1. verify test results and package on [pypi](https://pypi.org/project/skorch/)
 1. create `v<VERSION>` tag using github [release tool](https://github.com/skorch-dev/skorch/releases) and add the summary
-1. after the release, update the `VERSION` again, this time to the next higher patch version + `dev` (e.g. `0.9.1dev`)
+1. after the release, update the `VERSION` again, this time to the next higher patch version + `dev` (e.g. `0.9.0` -> `0.9.1dev`)
 1. check that a new [stable build](https://readthedocs.org/projects/skorch/builds/) of the docs was triggered on readthedocs
 1. release on [conda-forge](https://github.com/conda-forge/skorch-feedstock) by merging automatically created PR (requires access, so ping BenjaminBossan or, if not available, dhirschfeld)
