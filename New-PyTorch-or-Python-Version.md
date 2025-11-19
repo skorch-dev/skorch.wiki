@@ -1,3 +1,5 @@
+## PyTorch
+
 When adding support for a new PyTorch version, do the following:
 
 - Update `.github/workflows/testing.yml` (exclude combinations if necessary)
@@ -6,3 +8,7 @@ When adding support for a new PyTorch version, do the following:
 - Remove old PyTorch version (we officially support the 4 latest minor versions)
 - Create a PR to run the CI matrix
 - Fix issues if any
+
+## Python
+
+For new Python versions, proceed in the same way. Also update `PYTHON_VERSION` in `scripts/deploy.sh`.
